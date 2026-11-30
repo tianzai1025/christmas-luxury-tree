@@ -1,4 +1,9 @@
+
 # 豪华圣诞树 · 圣诞特别版
+
+> 在线地址：https://tianzai1025.github.io/christmas-luxury-tree/
+>
+> 本仓库是 `Blue-berry1120/Christmas-luxury-tree` 的**自包含部署版**：three.js、MediaPipe、手部模型、字体全部改为本地文件，不再依赖 jsdelivr / Google Fonts / Google 模型仓库，国内网络可直接打开；并补充了移动端自适应（相机自动按屏幕比例后移、控制栏可横向滚动）。
 
 纯前端实现的圣诞树主题页面，附带一个零依赖的 Node 本地静态服务器，用来在电脑上直接预览效果。
 
